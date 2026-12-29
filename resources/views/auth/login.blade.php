@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#05070a">
     <title>Iniciar sesión | Sistema de Pagos</title>
+    <meta name="description" content="Plataforma web para gestionar clientes, préstamos, cuotas, renovaciones y cobros al instante.">
+
+    {{-- Vista previa para WhatsApp / Open Graph --}}
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pancho.alwaysdata.net">
+    <meta property="og:title" content="SistemaPagos | Control de Préstamos y Cobros">
+    <meta property="og:description" content="Plataforma web para gestionar clientes, préstamos, cuotas, renovaciones y cobros al instante.">
+    <meta property="og:image" content="https://pancho.alwaysdata.net/img/og-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SistemaPagos | Control de Préstamos y Cobros">
+    <meta name="twitter:description" content="Plataforma web para gestionar clientes, préstamos, cuotas, renovaciones y cobros al instante.">
+    <meta name="twitter:image" content="https://pancho.alwaysdata.net/img/og-preview.jpg">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
